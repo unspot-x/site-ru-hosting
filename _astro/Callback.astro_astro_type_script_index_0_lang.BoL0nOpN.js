@@ -1,0 +1,1 @@
+import{n as e}from"./counters.BJCwsp0b.js";var t=document.querySelector(`.callback-window`);for(let n of document.querySelectorAll(`a[data-callback]`))n.addEventListener(`click`,n=>{n.preventDefault(),t.showModal(),e(`Click_header_CallMe`)});t.querySelector(`button`).addEventListener(`click`,()=>t.close()),t.addEventListener(`click`,e=>{e.target===t&&t.close()});
